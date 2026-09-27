@@ -24,13 +24,13 @@ export class AppComponent {
     },
     {
       name: 'Lakme/BerryWell',
-      cost: 4.1,
-      value: 10.2,
+      cost: 4.5,
+      value: 11.5,
     },
     {
       name: 'Oxi',
-      cost: 0.38,
-      value: 1.7,
+      cost: 0.45,
+      value: 1.8,
     },
     {
       name: 'Пудра эконом',
@@ -59,13 +59,13 @@ export class AppComponent {
     },
     {
       name: 'База маска',
-      cost: 0.4,
-      value: 1.2,
+      cost: 0.5,
+      value: 1.5,
     },
     {
       name: 'Маска Color',
-      cost: 2.5,
-      value: 5,
+      cost: 2.8,
+      value: 7,
     },
     {
       name: 'Рассходники',
